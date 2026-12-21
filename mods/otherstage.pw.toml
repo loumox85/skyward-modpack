@@ -1,0 +1,13 @@
+name = "Other Stage"
+filename = "otherstages-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a881f1db5f79192efe35e7003e7ac2d39b7821fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10202373
+project-id = 1351313

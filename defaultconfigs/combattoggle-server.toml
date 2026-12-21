@@ -1,0 +1,84 @@
+
+#Administration
+[admin]
+	#If true, a player is told in chat when an admin changes their mode, tag, or cooldown. Set false for silent administration.
+	announceAdminActionsToTarget = false
+	#Permission level required for the admin subcommands (get/set/tag/untag/resetcooldown/resync/debug).
+	#2 is the vanilla 'gamemaster' level and the historical default. 0 makes them available to everyone;
+	#4 restricts them to server owners. A permissions mod that grants command access still applies on top of this.
+	#Range: 0 ~ 4
+	adminPermissionLevel = 2
+	#If true, a player joining for the first time gets a one-off message explaining their mode, the keybind, and /combattoggle status.
+	sendWelcomeMessage = true
+	#If true, accepted and denied toggles play a short confirmation sound to the player.
+	playToggleSounds = true
+
+#Combat Toggle server configuration
+[server]
+	#Cooldown duration in seconds. 0 disables cooldowns entirely. (default 600 = 10 minutes)
+	#Range: 0 ~ 86400
+	cooldownSeconds = 600
+	#Combat tag duration after a PvP interaction, in seconds. 0 disables tagging entirely. (default 30)
+	#Range: 0 ~ 3600
+	combatTagSeconds = 30
+	#If true, PvP only works when BOTH attacker and victim are in Combat mode. If false, only the attacker's mode matters.
+	requireBothCombatEnabled = true
+	#If true, a player who becomes combat-tagged is switched to Combat mode and held there for the tag's duration.
+	#This takes precedence over allowToggleWhileTagged: while both are true, a tagged player cannot reach Peace mode.
+	#See restoreModeAfterTag for what happens when the tag runs out.
+	forceCombatWhileTagged = true
+	#If true, a tagged player may still toggle to Peace. If false, toggling to Peace is denied while tagged.
+	#Has no effect while forceCombatWhileTagged is true -- force mode wins.
+	allowToggleWhileTagged = false
+	#If true, a player who was forced into Combat by forceCombatWhileTagged returns to their previous mode when the tag expires.
+	#The restore is skipped if the player or an admin deliberately chose a mode while the tag was running,
+	#and it fires CombatToggleStateChangeEvent with reason TAG_EXPIRED_RESTORE so other mods can veto it.
+	#If false, the forced Combat mode simply persists after expiry.
+	restoreModeAfterTag = true
+	#Mode assigned to a player the first time they join. false = Peace (default), true = Combat.
+	#Applied exactly once, tracked by a persisted flag, so existing players are never re-assigned.
+	defaultCombatMode = false
+	#If true, 'bypass=true' on /combattoggle set may skip the cooldown gate. It never affects anything else.
+	allowAdminBypassCooldown = true
+	#If true, a cooldown starts when a player toggles mode.
+	cooldownTriggersOnToggle = false
+	#If true, a cooldown starts when a player deals or receives PvP damage. Recommended: true
+	cooldownTriggersOnPvp = true
+	#Which mode-transition directions an active cooldown blocks.
+	#  PEACE_ONLY (default): blocks Combat->Peace; Peace->Combat is always allowed (typical PvP-server config).
+	#  COMBAT_ONLY:          blocks Peace->Combat; Combat->Peace is always allowed (safe-zone-friendly servers).
+	#  BOTH:                 blocks both directions.
+	#  NONE:                 the cooldown is computed but never blocks a transition, and is therefore never shown.
+	#Allowed Values: BOTH, PEACE_ONLY, COMBAT_ONLY, NONE
+	cooldownScope = "PEACE_ONLY"
+	#Damage-type resource locations always blocked between players, regardless of mode.
+	#Useful to forbid specific PvP vectors while leaving the rest enabled.
+	#Example: ["minecraft:magic", "minecraft:indirect_magic", "minecraft:trident"].
+	#Entries are parsed and validated on load; malformed ones are reported in the log and ignored.
+	#Empty list (default) blocks nothing extra.
+	blockedDamageTypes = []
+
+#Nameplate visual customization
+[nameplate]
+	#Use vanilla scoreboard teams to show each player's mode on their nameplate.
+	#Set false to leave the scoreboard alone entirely -- the mod works fine without nameplate indicators.
+	useScoreboardTeams = true
+	#What to do when a player is already on a scoreboard team this mod does not own (factions, minigames, permissions mods).
+	#Vanilla team membership is exclusive, so this is a real either/or rather than something that can be worked around.
+	#  PRESERVE_EXISTING (default): leave the other team alone; that player simply gets no Combat Toggle nameplate.
+	#  OVERRIDE:                    move the player onto the Combat Toggle team, evicting them from the other one.
+	#Allowed Values: PRESERVE_EXISTING, OVERRIDE
+	teamConflictPolicy = "PRESERVE_EXISTING"
+	#If true, adds text/emoji prefixes to player nameplates
+	useEmojiPrefixes = true
+	#Text/emoji prefix for Combat mode players. Only BMP Unicode (U+0000-U+FFFF) renders in Minecraft's font. Supplementary emoji (surrogate pairs) show as garbled text.
+	combatEmoji = "⚔ "
+	#Text/emoji prefix for Peace mode players. Only BMP Unicode (U+0000-U+FFFF) renders in Minecraft's font. Supplementary emoji (surrogate pairs) show as garbled text.
+	peaceEmoji = "☕ "
+	#If true, uses scoreboard team colors (RED for Combat, BLUE for Peace)
+	useNameplateColors = true
+	#Scoreboard team name for Combat mode players. Max 16 characters, [A-Za-z0-9_.-] only, and must differ from peaceTeamName.
+	combatTeamName = "ct_combat"
+	#Scoreboard team name for Peace mode players. Max 16 characters, [A-Za-z0-9_.-] only, and must differ from combatTeamName.
+	peaceTeamName = "ct_peace"
+

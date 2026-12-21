@@ -1,0 +1,13 @@
+name = "Simple AFK"
+filename = "SimpleAFK-Forge-1.7.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/QdSH9Viy/versions/NDRO6m5Y/SimpleAFK-Forge-1.7.2.jar"
+hash-format = "sha512"
+hash = "eecca070eab5a3a1c259329cf3168391edbdfb10cf425ea2224f0112fb9b9e930d88628373617257ca072a74ae8fbb01f004a6b78d5ca17c903815161d795176"
+
+[update]
+[update.modrinth]
+mod-id = "QdSH9Viy"
+version = "NDRO6m5Y"

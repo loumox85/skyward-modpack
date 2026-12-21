@@ -1,0 +1,13 @@
+name = "Pala's Item Clear"
+filename = "palas-item-clear-1.20.1-forge-0.1.4.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "3a344bc64049d29691030d72128998b1cb570685"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10031469
+project-id = 1601947

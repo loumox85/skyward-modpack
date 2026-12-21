@@ -1,0 +1,393 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/combattoggle-client.toml"
+hash = "c69decc50ba10e9d7da3155feffa6a19e0bfae5b160540d7c4f7e72dd8769a3e"
+preserve = true
+
+[[files]]
+file = "config/skyward_install.json"
+hash = "b28dc9e44426efc23e22b712de6ed83ea6680de7e283a081a7ca5304f11cde5e"
+
+[[files]]
+file = "config/skyward_install_check-client.toml"
+hash = "efc9be9d0565fa30e4f66f139ac429a14d50058315b80334e32881c7684bb47e"
+
+[[files]]
+file = "defaultconfigs/combattoggle-server.toml"
+hash = "ca0d053f89f8585732552ab04bc2d81378e62af402f1315642e26941e64395f1"
+
+[[files]]
+file = "kubejs/assets/create_hypertube/lang/en_us.json"
+hash = "aec8ff898de9dae985e439200e0293893532383eae85e409afababd5de9f6d1a"
+
+[[files]]
+file = "kubejs/assets/create_hypertube/lang/fr_fr.json"
+hash = "1741e1eaadd72b0e395c8fbcfbbc8e7c08f800fc535a7eb3b4bb01073fc26a02"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_frost_crystal.json"
+hash = "7b2182c6503f8a652287c410498f3b8066b2b43bd4cea42604ece49ed85666cc"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_frost_crystal_obsidian.json"
+hash = "1c853dad30332a30d7120afbf46e043a88ee80cc87b8fab8859bd20ea8ede1e3"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_frost_crystal_stone.json"
+hash = "c6e7ab14e38bc57b323c392dffe86dedcdb01dd6366e418eb770743bf46e5c3c"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_lava_crystal.json"
+hash = "8df6fc8d1df752cdd149c2439bafca9816f64c5d96d3b4a08f07fc79fdc81675"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_lava_crystal_obsidian.json"
+hash = "d0b6f20c6d832d681086e4c1c0126ee9014c954452c0f0538a1fe2e016cbed03"
+
+[[files]]
+file = "kubejs/data/armorplus/worldgen/placed_feature/ore_lava_crystal_stone.json"
+hash = "c900dd31872f7fae382016447ad0d12886b25ff5a3aa40a5aa0a0629629f13eb"
+
+[[files]]
+file = "kubejs/server_scripts/skyward_boss_messages.js"
+hash = "fd6f76cd33a211d19865c9360311cbcbc77854bad537ebb5b3f99035b882208d"
+
+[[files]]
+file = "kubejs/server_scripts/skyward_gamerules.js"
+hash = "30f941d1158af2b61f0e836282451db35720a06e5d283761df7d376e04d29235"
+
+[[files]]
+file = "kubejs/server_scripts/skyward_lobby.js"
+hash = "a9fbab2bf5f805dad0b236c13cb2d80f2d119eb06677100b7c19a79ae79194fc"
+
+[[files]]
+file = "kubejs/server_scripts/skyward_pvp_alias.js"
+hash = "a6740cd931b048d2c60beda1a642694fbd7b70f02cc356ccf829c745386bec62"
+
+[[files]]
+file = "kubejs/server_scripts/skyward_tnt_limit.js"
+hash = "70516b484b739bd2e883ecaf8f709891a3e066fe410e6a5099d7d1110200fbaa"
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "d94f5fd662671e6f6f4bda5d89234aded7461a8a90d9f9fe3d5b8a7f17c25b54"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "e6f41277fe8e850cee0d1e9e554f54312a67206fc9b45eeac9905cc55c03e5ee"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+metafile = true
+
+[[files]]
+file = "mods/armorplus.pw.toml"
+hash = "8932aec40533c15529b691f21dd7756d9f7496d1cb9bd88d89c7791aedbc501b"
+metafile = true
+
+[[files]]
+file = "mods/better-leaderboards-bl.pw.toml"
+hash = "a2b6f723499ae7536c212c3f99ddc68056ff394a4f29a669d100710815e61b83"
+metafile = true
+
+[[files]]
+file = "mods/botarium.pw.toml"
+hash = "440a806e54d48cd4c5ef447ff8f1a6cd9a99d53d02ab90d50204be9b31c2f30d"
+metafile = true
+
+[[files]]
+file = "mods/buyclaimchunks.pw.toml"
+hash = "6a35940ef15d14336047360dd92ee8606d7a22c7119cb93ed3e00d9ad4796c20"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "2274e08910d949f9962383e2314e8d42490f2e8195782786392614d0f0879629"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "903352ffbd84d4b95fed905893f4715d9c3f88ec9fff6fb06f6e359e0b839dc3"
+metafile = true
+
+[[files]]
+file = "mods/combattoggle.pw.toml"
+hash = "be4d185f95000be671e3261f3a19b704f5df8559d4bcebdce43634035d8aa7f1"
+metafile = true
+
+[[files]]
+file = "mods/connectivity.pw.toml"
+hash = "ecc19205a3523f1d410c75ab03c60e8b7089820a87ad275f36a4a220cc7b6744"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
+metafile = true
+
+[[files]]
+file = "mods/cupboard.pw.toml"
+hash = "77f479f765b307ff09a3d0b90719bb3b929d59af193d1ed746dab513fe14f2c5"
+metafile = true
+
+[[files]]
+file = "mods/directauth.pw.toml"
+hash = "ea19b5d87367a3245e622c8c798ee551319e6065f36465a4be8cf3688a8a43f4"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-config-ui.pw.toml"
+hash = "ff78f66706639203996fe7bfafb5c3594e685a59984a8ef69bdf15190b72e882"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-core.pw.toml"
+hash = "e60c555462b584b49f14f3f39805adaf2c47bb8b59e6f833bc6ded7cc1ebf877"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc.pw.toml"
+hash = "0c5cc95212f9ec9a9155854af00a6e37a4fe01064d588491e3a087ab16f1f616"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "41158a94eafb6102940a635efb059c42a2894c6b06b65c10eb56c6754263336f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "8a185af41fb24e83e4497c9362943723b6afee585cf8a3bf280ac155d29bf593"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "7b2cc450f553b82439ae9422b8c2b4406dae1af3c48f7ce791a3576acff1d122"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ranks-forge.pw.toml"
+hash = "437a8ab514a54c9312ff5a7c8f5a2fa712f526bb531889b8ffc75d5d460cb6e0"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "df07d5af0d287b944943b65e0b0990dc21fbbad6fee05b9d698a9f62b906ea9c"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "c624f38381a6b1c7514ccd7e92d0b096fe159866cb02c13479bf9e107a9760f9"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "1a9564ded8e9cd1f843f9de7fc87ffbf73033aab51494205458b0e58cc0ab194"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "cb5b68b789f65948573c649190cafb90e8502a2fa186a31e9d7560f91c1f260d"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "d75874b6fc1a6f098631ee46757aaae5d3a04f4903c78a2e9b2c974eb736a9f3"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-integration.pw.toml"
+hash = "bcadb2b328a40f662615deb17ce40cc09fbc9cd8254a3d9bbf16c109899bd214"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "5ee2ad3a45076daa86e1ce5a6acbda9f9aaac72cd3efeb1334ac322aa3cfc147"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "9ec37ad87c0c174bdafe7d52fc98f96b83aaef0ad42ae59e196655d3d784f31f"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "ce79018f8560114e1412cf2870cfe8302348dea156041f938eb224d942ab0e16"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "8cad1023bbc6e5c13961de6248a88b91538f3ad315dfdbb40c969e25606d98eb"
+metafile = true
+
+[[files]]
+file = "mods/oculus.pw.toml"
+hash = "f83b253ca6a8e6f2f847952704da0e1fb00e65cbb10b7c9cb15d1a1780618da0"
+metafile = true
+
+[[files]]
+file = "mods/otherstage.pw.toml"
+hash = "8db2a3d243780f28e623c49c6234514447285f85cfa03190ed49735f9dce6b9b"
+metafile = true
+
+[[files]]
+file = "mods/palas-item-clear.pw.toml"
+hash = "67b7f3f10496b82b389f23e7c4e91fa90fa3389ba292aedc18bbacf6eeb571b8"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "43143d362250ad922b9b12c9b7e8e25858d75f8a744acf90cbb9fd0b02c5f1d4"
+metafile = true
+
+[[files]]
+file = "mods/resource-world.pw.toml"
+hash = "aea11809a072c78a5492c7356fb1f28aadcad34494ffeb47a9d7c2f61b751f11"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "b85e8417e797be3fdae046c487eeda8f54cdc88f3f20e462e0e229f8dd734214"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "5c07edd0c8fe82e85efd6c027476ba54cf98291526803b74614c3436292e4ab6"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
+metafile = true
+
+[[files]]
+file = "mods/server-i18n-api.pw.toml"
+hash = "9bbd873804118f8007cb8126e6198b14b5db008b84d59c58f8c3a0b85cacc841"
+metafile = true
+
+[[files]]
+file = "mods/simple-afk.pw.toml"
+hash = "d297512afc3f22b9c329bb40d617557a0be4bd79ead7e73de03d6cfec467bae5"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "566434bf323e3eac43f4102025ad6ad968677502c3906f3221b19fcc027833e0"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer.pw.toml"
+hash = "32c9f28beee1184093a661e1f9a8380651173556a3b6258b50acba730b4309c9"
+metafile = true
+
+[[files]]
+file = "mods/skyward_install_check-0.1.2.jar"
+hash = "7d4f403bc5313220034f77519ca84eb15984899fe4422e8535068aa6d5855a69"
+
+[[files]]
+file = "mods/skyward_skills-0.3.1.jar"
+hash = "a6a41b2bef2b1cf0e9f88825b97bb736a8bd0e2959a7d96c7bb37142dff9ebc0"
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "86a8342a11a6d7a0d5333ea6a2c80ff3d6aafc61ac4c950ba8313f950f74bf42"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "be28847a25d31cddc4bf0ab97d1495178e91c15b2c713f8cd365f60ca450fd0d"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "7d8f3a08fd4332475ce3930c7fd775c6cfc044ef8c81b8368fbd7bd19ead2012"
+metafile = true
+
+[[files]]
+file = "mods/thedragonlib.pw.toml"
+hash = "5c791d1bf845114ba805ab456729238c17c26bd6e0e801459c98d9274adb5088"
+metafile = true
+
+[[files]]
+file = "mods/vanishmod.pw.toml"
+hash = "33986119d1978cca091b8ec31b2e7cc5b348c2400a21e461e005f8641be700b6"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "152c6732da180e958fb29f492bae2e468d4dfd423ce4d3d0d31ef31c2eec6c61"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "3b896ddf7389ad7d403b354cd94966c65f4989c9675ec245681b5c78d5208317"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "aa463005ddcc4f556053f9e897393c358a070fef3669598a7850f3e7e9865a64"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "ba407f1d78f618c9dbea3d96b27528101c565e4db06d16e6c751b9929d3bc68f"
+preserve = true

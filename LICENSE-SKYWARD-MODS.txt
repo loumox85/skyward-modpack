@@ -1,0 +1,26 @@
+SKYWARD LICENSE v1 / LICENCE SKYWARD v1
+Copyright (c) 2026 Loumox85
+
+==== ENGLISH ====
+This mod was created by Loumox85, who directed, reviewed and tested the work. The code was written with the help of an AI (Claude, by Anthropic). These credits must be kept.
+1. Use. You may use, copy and run this mod free of charge, including on a server.
+2. Private modification. You may read and modify the source code for your own use or your own server.
+3. Modpacks. You may include the original, UNMODIFIED mod in a modpack, provided you keep this license, the author credit and a link to the official repository.
+4. No republication. You may not upload or redistribute this mod, modified or not, on any website, platform, mod hub or download service (including with ads, donations, paywalls, link shorteners or any other monetization), other than inside a modpack as allowed in point 3 and the official repository. Mirroring the jar alone is not permitted.
+5. Modified versions. You may not publish a modified version anywhere without first sending it to Loumox85, who reviews it and, if accepted, publishes it himself in the official repository.
+6. Authorship. You must not claim to be the author or remove the credits.
+7. No selling. You may not sell this mod or earn money from it.
+8. No warranty. The mod is provided "as is", without warranty; the author is not liable for any damage.
+Rights not granted here are reserved. Violations may be reported to the platform and pursued under copyright law.
+
+==== FRANCAIS ====
+Ce mod a été créé par Loumox85, qui a dirigé, vérifié et testé le travail. Le code a été écrit avec l'aide d'une IA (Claude, d'Anthropic). Ces mentions doivent être conservées.
+1. Utilisation. Vous pouvez utiliser, copier et exécuter ce mod gratuitement, y compris sur un serveur.
+2. Modification privée. Vous pouvez lire et modifier le code pour votre usage ou votre serveur.
+3. Modpacks. Vous pouvez inclure le mod ORIGINAL, NON MODIFIÉ, dans un modpack, en gardant cette licence, la mention de l'auteur et un lien vers le dépôt officiel.
+4. Pas de republication. Vous ne pouvez pas mettre en ligne ni redistribuer ce mod, modifié ou non, sur un site, une plateforme, un hub de mods ou un service de téléchargement (y compris avec publicité, dons, accès payant, raccourcisseurs de liens ou toute monétisation), en dehors d'un modpack comme permis au point 3 et du dépôt officiel. Héberger le jar seul n'est pas permis.
+5. Versions modifiées. Vous ne pouvez pas publier une version modifiée sans l'avoir d'abord envoyée à Loumox85, qui la vérifie et, s'il l'accepte, la publie lui-même dans le dépôt officiel.
+6. Paternité. Vous ne devez pas prétendre être l'auteur ni retirer les mentions.
+7. Pas de vente. Vous ne pouvez pas vendre ce mod ni en tirer un revenu.
+8. Aucune garantie. Le mod est fourni « tel quel », sans garantie ; l'auteur n'est pas responsable des dommages.
+Les droits non accordés ici sont réservés. Toute violation peut être signalée à la plateforme et poursuivie au titre du droit d'auteur.

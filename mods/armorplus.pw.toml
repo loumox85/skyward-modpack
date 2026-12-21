@@ -1,0 +1,13 @@
+name = "ArmorPlus"
+filename = "armorplus-1.20.1-20.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83afec5008c2d039f27d7e0600b5279f394e4e58"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8568240
+project-id = 237366

@@ -1,0 +1,13 @@
+name = "DirectAuth"
+filename = "directauth-forge-1.20.1-1.3.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/JpIrtAMW/versions/ZuUbGcFp/directauth-forge-1.20.1-1.3.2.jar"
+hash-format = "sha512"
+hash = "d25b2f0cbee0d5bbd8b6ffa15e6541da46d0788f6ea594794ddd576d2b35a9a923a18224bcf644fdde7a27d1efed3ca46c72d8bd89525955c2a818e6dcfb0801"
+
+[update]
+[update.modrinth]
+mod-id = "JpIrtAMW"
+version = "ZuUbGcFp"

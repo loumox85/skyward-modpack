@@ -1,0 +1,13 @@
+name = "Server I18n API"
+filename = "server_i18n_api-1.5.2-1.20.1-forge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "d2a01cf7dc735db82cd1014800e36ccbfe17a936"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8322916
+project-id = 1278793

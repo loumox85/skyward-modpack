@@ -1,0 +1,5 @@
+#Combat Toggle : indicateur Paix/Combat en haut a gauche (sinon cache sous Jade)
+[client]
+	hudAnchor = "LEFT"
+	hudXOffset = 4
+	hudYOffset = 6

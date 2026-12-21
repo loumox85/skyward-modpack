@@ -1,0 +1,13 @@
+name = "Better Leaderboards (BL)"
+filename = "better_leaderboards-1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0376ac0441e836d8c4127fe13b4dd635ec318b96"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7357614
+project-id = 1409698

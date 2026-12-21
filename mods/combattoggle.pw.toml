@@ -1,0 +1,13 @@
+name = "Combat Toggle"
+filename = "combattoggle-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o97ryxJy/versions/MLd8911U/combattoggle-2.0.0.jar"
+hash-format = "sha512"
+hash = "ef988d6b4231b4f587602a0119681e593d692cca18d1919a4ac5d7819a440af90515279450cfc88053974d078423e94e6a7d435bb9cf2685148e1a2f2c1185f7"
+
+[update]
+[update.modrinth]
+mod-id = "o97ryxJy"
+version = "MLd8911U"
