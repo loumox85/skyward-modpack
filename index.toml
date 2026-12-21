@@ -339,8 +339,8 @@ file = "mods/skyward_install_check-0.1.2.jar"
 hash = "7d4f403bc5313220034f77519ca84eb15984899fe4422e8535068aa6d5855a69"
 
 [[files]]
-file = "mods/skyward_skills-0.3.1.jar"
-hash = "a6a41b2bef2b1cf0e9f88825b97bb736a8bd0e2959a7d96c7bb37142dff9ebc0"
+file = "mods/skyward_skills-0.3.2.jar"
+hash = "fc865514e858b82e834298c432ad7069538fbf15b84c99f1cddd73b5427fdeaf"
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
@@ -389,5 +389,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "ba407f1d78f618c9dbea3d96b27528101c565e4db06d16e6c751b9929d3bc68f"
+hash = "1bedabd4107fc7fc90ca3cfdf2c7fa0a63399b7f8b1c4d6653f8573b5f7c0a8b"
 preserve = true
