@@ -1,0 +1,8 @@
+##[customization]
+
+B:show_customization_overlay = 'true';
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';
+

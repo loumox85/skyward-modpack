@@ -1,0 +1,58 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  is_enabled = true
+  render_custom_elements_behind_vanilla = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = skyward_titre
+  anchor_point = top-left
+  x = 6
+  y = 6
+  width = 105
+  height = 30
+  source = # Skyward
+  source_mode = direct
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = skyward_version
+  anchor_point = top-left
+  x = 6
+  y = 36
+  width = 105
+  height = 20
+  source = Pack version {"placeholder":"json","values":{"source":"config/skyward_install.json","json_path":"$.packVersion"}}
+  source_mode = direct
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = skyward_news
+  anchor_point = top-left
+  x = 6
+  y = 58
+  width = 105
+  height = 150
+  source = [source:local]/config/fancymenu/assets/skyward_news.md
+  source_mode = resource
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = skyward_tuto
+  anchor_point = top-right
+  x = -110
+  y = 6
+  width = 104
+  height = 20
+  label = Tuto de mise à jour
+  button_element_executable_block_identifier = skyward_tuto_bloc
+  [executable_block:skyward_tuto_bloc][type:generic] = [executables:skyward_tuto_action;]
+  [executable_action_instance:skyward_tuto_action][action_type:openlink] = https://example.com/
+}
+

@@ -6,12 +6,28 @@ hash = "c69decc50ba10e9d7da3155feffa6a19e0bfae5b160540d7c4f7e72dd8769a3e"
 preserve = true
 
 [[files]]
+file = "config/fancymenu/assets/skyward_news.md"
+hash = "408bc1b2c243df8f247d79a0b3fa213593772248a0fd9c0b99636d7d86b30483"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/skyward_accueil.txt"
+hash = "4938c1595efbbf8bdf7759b2936d17d27de1cac2e20506202ba47466b66b30ec"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "8b18616a664d9976f8ccff63fd1230e3cb9dd435bd55407336c1a0d2b05e4a1b"
+
+[[files]]
 file = "config/skyward_install.json"
 hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
 [[files]]
 file = "config/skyward_install_check-client.toml"
-hash = "61f15bab3930595759bd2323e00b5491534fde6986c7cb606b463dc27fc7814c"
+hash = "33aba18678c06edb2261fcdd8245566ac205337a875374579f16538f65fb3e87"
 
 [[files]]
 file = "defaultconfigs/combattoggle-server.toml"
@@ -175,6 +191,11 @@ hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "00ac8500047ee3d68d529fb2acbf57be3c0f622531ab0434bf192b2d3760937e"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
@@ -255,8 +276,18 @@ hash = "5ee2ad3a45076daa86e1ce5a6acbda9f9aaac72cd3efeb1334ac322aa3cfc147"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "646e07186d74573a2fbe26164fb39f037ae614c9ddcda21e969603d825d2aae5"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "9ec37ad87c0c174bdafe7d52fc98f96b83aaef0ad42ae59e196655d3d784f31f"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "c9f8bce06b85e4dbfdaecc7d0930bf7f4fabccc7967f867b7eb7acb8dd5b77a7"
 metafile = true
 
 [[files]]

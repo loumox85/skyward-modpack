@@ -3,7 +3,7 @@
 # Version minimale du modpack attendue dans config/skyward_install.json
 expectedPackVersion = "0.1.0-beta"
 # Mods obligatoires (identifiants)
-requiredMods = ["armorplus", "geckolib", "thedragonlib", "kubejs", "ftbquests", "ftbchunks", "jei", "combattoggle", "otherstages", "skyward_skills", "create", "createaddition", "ad_astra"]
+requiredMods = ["armorplus","geckolib","thedragonlib","kubejs","ftbquests","ftbchunks","ftbessentials","ftblibrary","ftbranks","ftbteams","jei","combattoggle","otherstages","skyward_skills","skyward_install_check","create","createaddition","create_hypertube","ad_astra","architectury","botarium","buyclaimchunks","better_leaderboards","clumps","connectivity","cupboard","easy_npc","easy_npc_bundle","easy_npc_config_ui","farmersdelight","ferritecore","gravestone","mezz_config","modernfix","naturescompass","pipez","resourcefulconfig","resourcefullib","rhino","sophisticatedbackpacks","sophisticatedcore","spark","storagedrawers","voicechat","yungsapi","betterdungeons","betterstrongholds","appleskin","dynamic_fps","embeddium","entityculling","immediatelyfast","jade","journeymap","jmi","oculus","fancymenu","konkrete","melody"]
 # A REMPLACER : liens ouverts par les boutons
 videoUrl = "https://example.com/video-installation"
 siteUrl = "https://example.com/skyward"
