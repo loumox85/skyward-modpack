@@ -321,7 +321,7 @@ element {
   width = 260
   height = 14
   stay_on_screen = false
-  source = ^^^%n%Chargement des ressources : {"placeholder":"game_loading_progress"} %%n%^^^
+  source = ^^^%n%2/2 - Chargement des ressources : {"placeholder":"game_loading_progress"} %%n%^^^
   source_mode = direct
   interactable = false
   user_scrolling = false

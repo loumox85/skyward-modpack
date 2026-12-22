@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "c0221c6ecb41762353b034e0b7cf855015a2d9d1f5fde03f877a412b251b1c24"
+hash = "5524ee2b81466fc9afddba359a6cfdaaf524aed1d9231da5fac28034163eaa69"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/acces.png"
@@ -139,7 +139,7 @@ hash = "a39a756b1ba2fa5f77971214186559736a2c3a4ba5bda9decd26778bc2064be1"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_chargement.txt"
-hash = "e79358cfb196986db288b06853e41fdfa679638002b0985e0b555c785d15136b"
+hash = "d534774bd9603e59e66453c9b2d71f02247aea5fe2e9e13854022a411b091985"
 
 [[files]]
 file = "config/fancymenu/options.txt"
