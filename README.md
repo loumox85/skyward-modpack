@@ -23,7 +23,6 @@ Copie aussi les deux jars Skyward du dossier `mods/`, puis les dossiers `config/
 | ArmorPlus | `armorplus-1.20.1-20.2.3.jar` | https://www.curseforge.com/projects/237366 |
 | Better Leaderboards (BL) | `better_leaderboards-1.0-SNAPSHOT.jar` | https://www.curseforge.com/projects/1409698 |
 | Botarium | `botarium-forge-1.20.1-2.3.4.jar` | https://modrinth.com/mod/2u6LRnMa/version/O7D6FTfW |
-| BuyClaimChunks | `buyclaimchunks-1.0.jar` | https://www.curseforge.com/projects/1426083 |
 | Clumps | `Clumps-forge-1.20.1-12.0.0.4.jar` | https://modrinth.com/mod/Wnxd13zP/version/nAHGB5ls |
 | Combat Toggle | `combattoggle-2.0.0.jar` | https://modrinth.com/mod/o97ryxJy/version/MLd8911U |
 | Connectivity | `connectivity-1.20.1-7.7.jar` | https://www.curseforge.com/projects/470193 |

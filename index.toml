@@ -151,7 +151,7 @@ hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
 [[files]]
 file = "config/skyward_install_check-client.toml"
-hash = "532dd263b021ab05fd5e15632f65e79b63f8e8f9cb7331859db5f8701e99a9ff"
+hash = "3f21c6d86979dfeff93772b47569f8bd082d7f0434b0dc87c16a566c15003255"
 
 [[files]]
 file = "defaultconfigs/combattoggle-server.toml"
@@ -206,8 +206,8 @@ file = "kubejs/server_scripts/skyward_pvp_alias.js"
 hash = "a6740cd931b048d2c60beda1a642694fbd7b70f02cc356ccf829c745386bec62"
 
 [[files]]
-file = "kubejs/server_scripts/skyward_tnt_limit.js"
-hash = "70516b484b739bd2e883ecaf8f709891a3e066fe410e6a5099d7d1110200fbaa"
+file = "kubejs/startup_scripts/skyward_anticrash.js"
+hash = "7f7deb270acbe64da82c8f90e00f4f975d0c89ed77287366e33a810003eed21f"
 
 [[files]]
 file = "mods/ad-astra.pw.toml"
@@ -237,11 +237,6 @@ metafile = true
 [[files]]
 file = "mods/botarium.pw.toml"
 hash = "440a806e54d48cd4c5ef447ff8f1a6cd9a99d53d02ab90d50204be9b31c2f30d"
-metafile = true
-
-[[files]]
-file = "mods/buyclaimchunks.pw.toml"
-hash = "6a35940ef15d14336047360dd92ee8606d7a22c7119cb93ed3e00d9ad4796c20"
 metafile = true
 
 [[files]]
