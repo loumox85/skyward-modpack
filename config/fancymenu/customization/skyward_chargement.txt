@@ -285,18 +285,6 @@ element {
 
 element {
   element_type = image
-  instance_identifier = skyward_logo_fixe
-  anchor_point = top-centered
-  x = -107
-  y = 12
-  width = 215
-  height = 44
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/logo.png
-}
-
-element {
-  element_type = image
   instance_identifier = skyward_logo
   anchor_point = top-centered
   x = -107
@@ -304,7 +292,7 @@ element {
   width = 215
   height = 44
   stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/logo.apng
+  source = [source:local]/config/fancymenu/assets/skyward/logo.png
 }
 
 element {
@@ -316,7 +304,7 @@ element {
   width = 260
   height = 12
   stay_on_screen = false
-  bar_texture = [source:local]/config/fancymenu/assets/skyward/barre.apng
+  bar_texture = [source:local]/config/fancymenu/assets/skyward/barre.png
   background_texture = [source:local]/config/fancymenu/assets/skyward/barre_fond.png
   direction = right
   value_mode = percentage

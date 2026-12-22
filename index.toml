@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "993ddda08e994f20e1f59bef3bf624b9eee68475df4527e5a5a35e4cb73c6aff"
+hash = "c0221c6ecb41762353b034e0b7cf855015a2d9d1f5fde03f877a412b251b1c24"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/acces.png"
@@ -18,8 +18,8 @@ file = "config/fancymenu/assets/skyward/acces_survol.png"
 hash = "e84038e728beb68fe47861d546bd57f6dad028bc447ee3c214c6e012ed854975"
 
 [[files]]
-file = "config/fancymenu/assets/skyward/barre.apng"
-hash = "4f5be5e8952ba1c18c6fe10c72883cdef703f22f743944565f9ab3e09415c096"
+file = "config/fancymenu/assets/skyward/barre.png"
+hash = "fea58f948bc3e4678706d299d91f5be41e674fa0c3e5938ec2c2108b98d1f468"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/barre_fond.png"
@@ -34,10 +34,6 @@ file = "config/fancymenu/assets/skyward/bouton_inactif.png"
 hash = "c5b4d7568d0d672ec5ae242a976286ebed9a23e7c91d1b35adb9f3a68d2b25fb"
 
 [[files]]
-file = "config/fancymenu/assets/skyward/bouton_principal.png"
-hash = "1057fec25e8cfbdedb54d4908ae73de6fc03e7ae065e757601da9183637ba037"
-
-[[files]]
 file = "config/fancymenu/assets/skyward/bouton_survol.png"
 hash = "cbc3e805068a926532637b376f4e3bfe087b14df40ff46a851ede282dc8b25f3"
 
@@ -47,15 +43,15 @@ hash = "e6129b91576bdab7337cb41f54e65c2120dc2ac3cb6b31688a0b7dc06d1d9734"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/chargement.png"
-hash = "8242568ab2d2608df93bc48224267290f85b12ec7778543758699806b4a8eb1b"
+hash = "5f897bbc586c38e1a714d5b778b0299a336713946b405c3c1e4ec57cac808ea1"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/ciel_lune.png"
-hash = "e19ecaa7dcc7aaed86c75daadda7be7bb232740792f2e66d1088ffd4f00ba0c5"
+hash = "7b89577f3ab879c5d9f73807fd7db65455b574274c9bc79c6989443520dc875c"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/ciel_montee.png"
-hash = "9e7b63beaffd6e490ffae7174544ec371adbddf2250639eb09d0a2d12e0cb733"
+hash = "6593d345ca2520b98c50c0e38db86f202387944b99ff970a476bdb7edc7b63ef"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/flamme.apng"
@@ -64,6 +60,10 @@ hash = "8048462f61b67ac0a047a5293da52e8c7912259d0d18d8d0ce6df08fa1eec4a9"
 [[files]]
 file = "config/fancymenu/assets/skyward/flamme.png"
 hash = "6dbfef5cd3980da7d0cd476969868612501369dbede78b0a634b84c0d9c05b24"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fond_menu.png"
+hash = "c17ac42be0c79066d45cfd1ae3c1f5f744d66d42eb1de6568c6aa42b054b20a2"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/fumee0.png"
@@ -98,10 +98,6 @@ file = "config/fancymenu/assets/skyward/langue_survol.png"
 hash = "4960c6f28129860e3c2a6217f09dd6203ffab0ea17dfc4f47aa04742c004eeac"
 
 [[files]]
-file = "config/fancymenu/assets/skyward/logo.apng"
-hash = "fc6c13236f2fa9ace4e0797771f130820f3916af7ebc2fb320aa3431e7df376c"
-
-[[files]]
 file = "config/fancymenu/assets/skyward/logo.png"
 hash = "7ae6316eb560b9679875e8ecb181d2041064980e1c8d12e6cf37949d0a00ab24"
 
@@ -114,12 +110,8 @@ file = "config/fancymenu/assets/skyward/ombre_terre.png"
 hash = "dda39b776b81f417a1a5e6d70a839e173449fdd8b69151513518e36b4c9dca88"
 
 [[files]]
-file = "config/fancymenu/assets/skyward/sol_lune.png"
-hash = "cfe8988c4127d0e0ef91c042c3a532c9b397211124bfa8cc1908ca01d18ca2b0"
-
-[[files]]
 file = "config/fancymenu/assets/skyward/sol_terre.png"
-hash = "637b70a1558eda331f3d6682155e20965881e5fd987c4fc068cbe5a0e3b93987"
+hash = "1ba1b9ce37481fef38c0dbea7078968696fc3fc8907aa5a6b8d33b6bff112a5c"
 
 [[files]]
 file = "config/fancymenu/assets/skyward/vide.png"
@@ -143,15 +135,15 @@ hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_accueil.txt"
-hash = "eb475563d8a3a9198586879e30ecf1a7050f2c6a3dcdb958cbb93f18af8a7f28"
+hash = "a39a756b1ba2fa5f77971214186559736a2c3a4ba5bda9decd26778bc2064be1"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_chargement.txt"
-hash = "be91b57d4c5054f4baa3aac8657da1be66ff76a19d8596be93cfdd5bc8b9e685"
+hash = "e79358cfb196986db288b06853e41fdfa679638002b0985e0b555c785d15136b"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "690d9ba9bdd84e595ce3127d358ca2b10d8ec9ed891de0910005883c4af1bc64"
+hash = "35619282d7913e660a0e0d9c992eefe2ca16e4d979b2c72bea538781120bf842"
 
 [[files]]
 file = "config/skyward_install.json"

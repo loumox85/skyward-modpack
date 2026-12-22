@@ -9,7 +9,7 @@ layout-meta {
 
 menu_background {
   background_type = image
-  image_path = [source:local]/config/fancymenu/assets/skyward/ciel_lune.png
+  image_path = [source:local]/config/fancymenu/assets/skyward/fond_menu.png
   instance_identifier = skyward_fond
 }
 
@@ -58,27 +58,11 @@ element {
   height = 1
   stay_on_screen = false
   target_elements = [{"targetElementId": "skyward_temps", "timingOffsetMs": 0}]
-  keyframes = [{"timestamp": 0, "posOffsetX": 0, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky0"}, {"timestamp": 250, "posOffsetX": 0, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky1"}, {"timestamp": 6250, "posOffsetX": 10000, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky2"}, {"timestamp": 86400000, "posOffsetX": 10000, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky3"}]
+  keyframes = [{"timestamp": 0, "posOffsetX": 0, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky0"}, {"timestamp": 200, "posOffsetX": 0, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky1"}, {"timestamp": 3400, "posOffsetX": 10000, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky2"}, {"timestamp": 86400000, "posOffsetX": 10000, "posOffsetY": 0, "baseWidth": 1, "baseHeight": 1, "anchorPoint": {"name": "top-left"}, "stickyAnchor": false, "uniqueIdentifier": "sky3"}]
   loop = false
   offset_mode = true
   ignore_size = true
   ignore_position = false
-}
-
-element {
-  element_type = image
-  instance_identifier = skyward_sol
-  anchor_point = top-left
-  x = 0
-  y = 0
-  width = 10
-  height = 10
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/sol_lune.png
-  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(0)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(620*((1-3.2*({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)+abs(1-3.2*({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)))/2)^2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(1920)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(1080)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
 }
 
 element {
@@ -137,82 +121,6 @@ element {
 
 element {
   element_type = image
-  instance_identifier = skyward_poussiere0
-  anchor_point = top-left
-  x = 0
-  y = 0
-  width = 10
-  height = 10
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/fumee0.png
-  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1342.5-(120*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.90)/0.055)^2))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(867-(120*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.90)/0.055)^2))*0.45)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(120*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.90)/0.055)^2))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((120*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.90)/0.055)^2))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  element_loading_requirement_container_identifier = skyward_poussiere0_c
-  [loading_requirement_container_meta:skyward_poussiere0_c] = [groups:][instances:skyward_poussiere0_r;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_poussiere0_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"7400"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"9990"]$
-}
-
-element {
-  element_type = image
-  instance_identifier = skyward_poussiere1
-  anchor_point = top-left
-  x = 0
-  y = 0
-  width = 10
-  height = 10
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/fumee1.png
-  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1397.5-(130*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.93)/0.055)^2))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(867-(130*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.93)/0.055)^2))*0.45)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(130*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.93)/0.055)^2))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((130*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.93)/0.055)^2))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  element_loading_requirement_container_identifier = skyward_poussiere1_c
-  [loading_requirement_container_meta:skyward_poussiere1_c] = [groups:][instances:skyward_poussiere1_r;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_poussiere1_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"7700"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"9990"]$
-}
-
-element {
-  element_type = image
-  instance_identifier = skyward_poussiere2
-  anchor_point = top-left
-  x = 0
-  y = 0
-  width = 10
-  height = 10
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/fumee2.png
-  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1282.5-(105*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.96)/0.055)^2))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(867-(105*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.96)/0.055)^2))*0.45)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(105*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.96)/0.055)^2))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((105*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.96)/0.055)^2))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  element_loading_requirement_container_identifier = skyward_poussiere2_c
-  [loading_requirement_container_meta:skyward_poussiere2_c] = [groups:][instances:skyward_poussiere2_r;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_poussiere2_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"8000"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"9990"]$
-}
-
-element {
-  element_type = image
-  instance_identifier = skyward_poussiere3
-  anchor_point = top-left
-  x = 0
-  y = 0
-  width = 10
-  height = 10
-  stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/fumee3.png
-  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1457.5-(110*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.98)/0.055)^2))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(867-(110*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.98)/0.055)^2))*0.45)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(110*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.98)/0.055)^2))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((110*exp(0-((({"placeholder":"elementposx","values":{"id":"skyward_temps"}}/10000)-0.98)/0.055)^2))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
-  element_loading_requirement_container_identifier = skyward_poussiere3_c
-  [loading_requirement_container_meta:skyward_poussiere3_c] = [groups:][instances:skyward_poussiere3_r;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_poussiere3_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"8200"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_temps"}}","compare_with":"9990"]$
-}
-
-element {
-  element_type = image
   instance_identifier = skyward_voile
   anchor_point = top-left
   x = 0
@@ -233,7 +141,7 @@ element {
   width = 215
   height = 44
   stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward/logo.apng
+  source = [source:local]/config/fancymenu/assets/skyward/logo.png
   appearance_delay = no_delay
   fade_in_v2 = first_time
   fade_in_speed = 1.5
@@ -250,7 +158,7 @@ vanilla_button {
   stay_on_screen = false
   is_hidden = false
   label = §r  {"placeholder":"local","values":{"key":"menu.singleplayer"}}
-  backgroundnormal = [source:local]/config/fancymenu/assets/skyward/bouton_principal.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/skyward/bouton.png
   backgroundhovered = [source:local]/config/fancymenu/assets/skyward/bouton_survol.png
   background_texture_inactive = [source:local]/config/fancymenu/assets/skyward/bouton_inactif.png
   nine_slice_custom_background = true
@@ -501,7 +409,7 @@ element {
   width = 100
   height = 14
   stay_on_screen = false
-  source = %#FFC46B%Version {"placeholder":"json","values":{"source":"config/skyward_install.json","json_path":"$.packVersion"}}%#%
+  source = %#FFC46B%Version 0.1.0-beta%#%
   source_mode = direct
   interactable = false
   user_scrolling = false
