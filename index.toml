@@ -7,11 +7,11 @@ preserve = true
 
 [[files]]
 file = "config/skyward_install.json"
-hash = "b28dc9e44426efc23e22b712de6ed83ea6680de7e283a081a7ca5304f11cde5e"
+hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
 [[files]]
 file = "config/skyward_install_check-client.toml"
-hash = "efc9be9d0565fa30e4f66f139ac429a14d50058315b80334e32881c7684bb47e"
+hash = "61f15bab3930595759bd2323e00b5491534fde6986c7cb606b463dc27fc7814c"
 
 [[files]]
 file = "defaultconfigs/combattoggle-server.toml"

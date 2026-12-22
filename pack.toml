@@ -1,12 +1,12 @@
 name = "Skyward"
 author = "Skyward"
-version = "0.0.1"
+version = "0.1.0-beta"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9dfc12184b4427e5073492373285419de4175a55e7e042fb9f044ce3feea6e63"
+hash = "e900bbbc6cd2f3ad701c76d82beb7a238642d04fa385fc59343f60a2b703a425"
 
 [versions]
 forge = "47.4.28"
