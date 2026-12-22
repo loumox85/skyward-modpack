@@ -1,0 +1,35 @@
+##[general]
+
+B:early_fade_out_elements = 'true';
+B:allow_universal_layouts = 'false';
+B:fade_out_loading_screen = 'true';
+B:wait_for_textures_in_loading = 'true';
+
+
+##[early_loading]
+
+B:early_loading_background_preserve_aspect_ratio = 'true';
+B:early_loading_bar_show_text = 'true';
+B:early_loading_hide_bar = 'false';
+B:early_loading_hide_logger = 'true';
+B:early_loading_hide_logo = 'false';
+F:early_loading_bar_text_scale = '1.0';
+I:early_loading_bar_height = '12';
+I:early_loading_bar_position_offset_x = '0';
+I:early_loading_bar_position_offset_y = '18';
+I:early_loading_bar_width = '260';
+I:early_loading_layout_version = '2';
+I:early_loading_logo_height = '44';
+I:early_loading_logo_position_offset_x = '0';
+I:early_loading_logo_position_offset_y = '-94';
+I:early_loading_logo_width = '215';
+S:early_loading_background_color = '#000000';
+S:early_loading_background_texture_path = '/config/fancymenu/assets/skyward/chargement.png';
+S:early_loading_bar_background_texture_path = '/config/fancymenu/assets/skyward/barre_fond.png';
+S:early_loading_bar_fill_color = '#FFFFFF';
+S:early_loading_bar_frame_color = '#FFFFFF';
+S:early_loading_bar_progress_texture_path = '/config/fancymenu/assets/skyward/barre.apng';
+S:early_loading_bar_text = 'Chargement des mods : {progress} %';
+S:early_loading_bar_text_color = '#FFFFFF';
+S:early_loading_logo_texture_path = '/config/fancymenu/assets/skyward/logo.apng';
+S:early_loading_window_title = 'Skyward';

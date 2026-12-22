@@ -1,0 +1,355 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  is_enabled = true
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/skyward/ciel_lune.png
+  instance_identifier = skyward_fond
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_cadre
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/vide.png
+  base_opacity = 0.0
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"ceil((({"placeholder":"guiwidth"}+{"placeholder":"guiheight"}*1.7777778+abs({"placeholder":"guiwidth"}-{"placeholder":"guiheight"}*1.7777778))/2))"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"ceil((({"placeholder":"guiwidth"}+{"placeholder":"guiheight"}*1.7777778+abs({"placeholder":"guiwidth"}-{"placeholder":"guiheight"}*1.7777778))/2)/1.7777778)"}}
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiwidth"}-ceil((({"placeholder":"guiwidth"}+{"placeholder":"guiheight"}*1.7777778+abs({"placeholder":"guiwidth"}-{"placeholder":"guiheight"}*1.7777778))/2)))/2"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"({"placeholder":"guiheight"}-ceil((({"placeholder":"guiwidth"}+{"placeholder":"guiheight"}*1.7777778+abs({"placeholder":"guiwidth"}-{"placeholder":"guiheight"}*1.7777778))/2)/1.7777778))/2"}}
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = skyward_avance
+  anchor_point = top-left
+  x = 0
+  y = -30
+  width = 2000
+  height = 2
+  stay_on_screen = false
+  bar_color = #00000000
+  background_color = #00000000
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  progress_for_element_anchor = true
+  smooth_filling_animation = true
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_repere
+  anchor_point = element
+  anchor_point_element = skyward_avance
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = false
+  base_opacity = 0.0
+  source = [source:local]/config/fancymenu/assets/skyward/vide.png
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_ciel
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/ciel_montee.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(0)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(2160*(1+({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)/0.84-abs(1-({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)/0.84))/2-2160)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(1920)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(3240)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_sol
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/sol_terre.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(0)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(1920)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(1080)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_sol_c
+  [loading_requirement_container_meta:skyward_sol_c] = [groups:][instances:skyward_sol_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_sol_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"0"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_ombre
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/ombre_terre.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(620)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(680+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(700)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(400)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_ombre_c
+  [loading_requirement_container_meta:skyward_ombre_c] = [groups:][instances:skyward_ombre_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_ombre_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"0"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"60"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_flamme_fixe
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/flamme.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(977.0-52*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+((993-210*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000))))-46*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(104*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(320*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_flamme_fixe_c
+  [loading_requirement_container_meta:skyward_flamme_fixe_c] = [groups:][instances:skyward_flamme_fixe_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_flamme_fixe_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"2200"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_flamme
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/flamme.apng
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(977.0-52*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+((993-210*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000))))-46*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(104*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(320*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_flamme_c
+  [loading_requirement_container_meta:skyward_flamme_c] = [groups:][instances:skyward_flamme_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_flamme_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"2200"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fusee
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fusee_terre.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(977.0-120.0*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+((993-210*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000))))-703*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(240*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(703*(1-0.36*(1-exp(0-7*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fumee0
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fumee0.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(827.0-(330*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(973-(330*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.5+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(330*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((330*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_fumee0_c
+  [loading_requirement_container_meta:skyward_fumee0_c] = [groups:][instances:skyward_fumee0_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_fumee0_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fumee1
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fumee1.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1097.0-(350*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(983-(350*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.5+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(350*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((350*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_fumee1_c
+  [loading_requirement_container_meta:skyward_fumee1_c] = [groups:][instances:skyward_fumee1_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_fumee1_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fumee2
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fumee2.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(677.0-(260*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(998-(260*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.5+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(260*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((260*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_fumee2_c
+  [loading_requirement_container_meta:skyward_fumee2_c] = [groups:][instances:skyward_fumee2_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_fumee2_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fumee3
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fumee3.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(1277.0-(280*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(1003-(280*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.5+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(280*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((280*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_fumee3_c
+  [loading_requirement_container_meta:skyward_fumee3_c] = [groups:][instances:skyward_fumee3_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_fumee3_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_fumee4
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/fumee0.png
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposx","values":{"id":"skyward_cadre"}}+(957.0-(380*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))/2)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"elementposy","values":{"id":"skyward_cadre"}}+(1013-(380*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.5+3000*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)^1.25)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(380*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((380*(1-exp(0-28*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*(1+2*({"placeholder":"elementposx","values":{"id":"skyward_repere"}}/2000)))*0.93)*{"placeholder":"elementwidth","values":{"id":"skyward_cadre"}}/1920"}}
+  element_loading_requirement_container_identifier = skyward_fumee4_c
+  [loading_requirement_container_meta:skyward_fumee4_c] = [groups:][instances:skyward_fumee4_r;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:skyward_fumee4_r] = ["mode":"bigger-than-or-equals","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"24"]$["mode":"smaller-than","number":"{"placeholder":"elementposx","values":{"id":"skyward_repere"}}","compare_with":"1000"]$
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_voile_bas
+  anchor_point = bottom-left
+  x = 0
+  y = -120
+  width = 100
+  height = 120
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/voile_bas.png
+  stretch_x = true
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_logo_fixe
+  anchor_point = top-centered
+  x = -107
+  y = 12
+  width = 215
+  height = 44
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/logo.png
+}
+
+element {
+  element_type = image
+  instance_identifier = skyward_logo
+  anchor_point = top-centered
+  x = -107
+  y = 12
+  width = 215
+  height = 44
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/skyward/logo.apng
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = skyward_barre
+  anchor_point = bottom-centered
+  x = -130
+  y = -46
+  width = 260
+  height = 12
+  stay_on_screen = false
+  bar_texture = [source:local]/config/fancymenu/assets/skyward/barre.apng
+  background_texture = [source:local]/config/fancymenu/assets/skyward/barre_fond.png
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  smooth_filling_animation = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = skyward_pourcent
+  anchor_point = bottom-centered
+  x = -130
+  y = -33
+  width = 260
+  height = 14
+  stay_on_screen = false
+  source = ^^^%n%Chargement des ressources : {"placeholder":"game_loading_progress"} %%n%^^^
+  source_mode = direct
+  interactable = false
+  user_scrolling = false
+  grabber_color_normal = #00000000
+  grabber_color_hover = #00000000
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+

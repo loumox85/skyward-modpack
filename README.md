@@ -27,15 +27,19 @@ Copie aussi les deux jars Skyward du dossier `mods/`, puis les dossiers `config/
 | Clumps | `Clumps-forge-1.20.1-12.0.0.4.jar` | https://modrinth.com/mod/Wnxd13zP/version/nAHGB5ls |
 | Combat Toggle | `combattoggle-2.0.0.jar` | https://modrinth.com/mod/o97ryxJy/version/MLd8911U |
 | Connectivity | `connectivity-1.20.1-7.7.jar` | https://www.curseforge.com/projects/470193 |
-| Create | `create-1.20.1-6.0.8.jar` | https://modrinth.com/mod/LNytGWDc/version/8amzvn9x |
 | Create Crafts & Additions | `createaddition-1.20.1-1.3.3.jar` | https://modrinth.com/mod/kU1G12Nn/version/9LgyB6Yb |
+| Create | `create-1.20.1-6.0.8.jar` | https://modrinth.com/mod/LNytGWDc/version/8amzvn9x |
+| Create: Hypertubes | `create_hypertube-0.6.1-FORGE.jar` | https://modrinth.com/mod/ATDdrG1y/version/Kk87Hx6x |
 | Cupboard | `cupboard-1.20.1-4.2.jar` | https://www.curseforge.com/projects/326652 |
+| Drippy Early Loading Module | `drippyloadingscreen-earlywindow_forge_3.2.1_MC_1.20.1.jar` | https://modrinth.com/mod/k3TlcLvL/version/SyXfAkOy |
+| Drippy Loading Screen | `drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar` | https://modrinth.com/mod/v3CYg2V9/version/uqctAyKu |
 | Dynamic FPS | `dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar` | https://modrinth.com/mod/LQ3K71Q1/version/EjdIWWqG |
+| Easy NPC | `easy_npc_bundle-forge-1.20.1-7.22.2.jar` | https://modrinth.com/mod/CgGEe1h3/version/C8ot6jfT |
 | Easy NPC: Config UI | `easy_npc_config_ui-forge-1.20.1-7.22.2.jar` | https://modrinth.com/mod/uTGjf7vA/version/7bJBNdF0 |
 | Easy NPC: Core | `easy_npc-forge-1.20.1-7.22.2.jar` | https://modrinth.com/mod/Epm6R3P2/version/rJ6HFKom |
-| Easy NPC | `easy_npc_bundle-forge-1.20.1-7.22.2.jar` | https://modrinth.com/mod/CgGEe1h3/version/C8ot6jfT |
 | Embeddium | `embeddium-0.3.31+mc1.20.1.jar` | https://modrinth.com/mod/sk9rgfiA/version/UTbfe5d1 |
 | Entity Culling | `entityculling-forge-1.12.3-mc1.20.1.jar` | https://modrinth.com/mod/NNAgCjsB/version/cpYS7AdN |
+| FancyMenu | `fancymenu_forge_3.11.2_MC_1.20.1.jar` | https://modrinth.com/mod/Wq5SjeWM/version/YdGxmiXW |
 | Farmer's Delight | `FarmersDelight-1.20.1-1.3.4.jar` | https://modrinth.com/mod/R2OftAxM/version/SiIpcZzM |
 | FerriteCore | `ferritecore-6.0.1-forge.jar` | https://modrinth.com/mod/uXXizFIs/version/DG5Fn9Sz |
 | FTB Chunks (NeoForge) | `ftb-chunks-forge-2001.3.9.jar` | https://www.curseforge.com/projects/314906 |
@@ -46,13 +50,14 @@ Copie aussi les deux jars Skyward du dossier `mods/`, puis les dossiers `config/
 | FTB Teams (NeoForge) | `ftb-teams-forge-2001.3.2.jar` | https://www.curseforge.com/projects/404468 |
 | Geckolib | `geckolib-forge-1.20.1-4.8.6.jar` | https://modrinth.com/mod/8BmcQJ2H/version/l8N3pwg6 |
 | GraveStone Mod | `gravestone-forge-1.20.1-1.0.35.jar` | https://modrinth.com/mod/RYtXKJPr/version/q9kZE5Xo |
-| Create: Hypertubes | `create_hypertube-0.6.1-FORGE.jar` | https://modrinth.com/mod/ATDdrG1y/version/Kk87Hx6x |
 | ImmediatelyFast | `ImmediatelyFast-Forge-1.5.5+1.20.4.jar` | https://modrinth.com/mod/5ZwdcRci/version/rvsLEEZU |
 | Jade 🔍 | `Jade-1.20.1-Forge-11.13.3.jar` | https://modrinth.com/mod/nvQzSEkH/version/xJQHCmWJ |
-| Just Enough Items (JEI) | `jei-1.20.1-forge-15.75.0.244.jar` | https://modrinth.com/mod/u6dRKJwZ/version/8v3RFqan |
 | JourneyMap Integration | `jmi-forge-1.20.1-0.15-74.jar` | https://modrinth.com/mod/M1ZKbfkJ/version/sRcVOa3L |
 | JourneyMap | `journeymap-forge-1.20.1-6.0.9.jar` | https://www.curseforge.com/projects/32274 |
+| Just Enough Items (JEI) | `jei-1.20.1-forge-15.75.0.244.jar` | https://modrinth.com/mod/u6dRKJwZ/version/8v3RFqan |
+| Konkrete | `konkrete_forge_1.8.0_MC_1.20-1.20.1.jar` | https://modrinth.com/mod/J81TRJWm/version/skYziQQL |
 | KubeJS | `kubejs-forge-2001.6.5-build.26.jar` | https://modrinth.com/mod/umyGl7zF/version/hVR2xUSr |
+| Melody | `melody_forge_1.0.3_MC_1.20.1-1.20.4.jar` | https://modrinth.com/mod/CVT4pFB2/version/lJlW5r8R |
 | MezzConfig | `mezz_config-1.20.1-forge-0.7.3.jar` | https://modrinth.com/mod/7tEfOcA7/version/eqVRAF1i |
 | ModernFix | `modernfix-forge-5.28.9+mc1.20.1.jar` | https://modrinth.com/mod/nmDcB62a/version/bN1zN6sT |
 | Nature's Compass | `NaturesCompass-1.20.1-1.12.0-forge.jar` | https://modrinth.com/mod/fPetb5Kh/version/eRSDvCjN |

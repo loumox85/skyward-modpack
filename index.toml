@@ -6,20 +6,152 @@ hash = "c69decc50ba10e9d7da3155feffa6a19e0bfae5b160540d7c4f7e72dd8769a3e"
 preserve = true
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "993ddda08e994f20e1f59bef3bf624b9eee68475df4527e5a5a35e4cb73c6aff"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/acces.png"
+hash = "a4ab86c8302f4b57aaa515a989840afe63ccc0a10cfa8e999e0df3c5a90f198e"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/acces_survol.png"
+hash = "e84038e728beb68fe47861d546bd57f6dad028bc447ee3c214c6e012ed854975"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/barre.apng"
+hash = "4f5be5e8952ba1c18c6fe10c72883cdef703f22f743944565f9ab3e09415c096"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/barre_fond.png"
+hash = "569b3eedb8794f1047bd803463cbe4cde093b8143b45e22a7d66153c7f1a87a1"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/bouton.png"
+hash = "515e656da74b3dc4436cb646416c31425a3ec6d5f6b7c7304f1e0aae9e9e98fb"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/bouton_inactif.png"
+hash = "c5b4d7568d0d672ec5ae242a976286ebed9a23e7c91d1b35adb9f3a68d2b25fb"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/bouton_principal.png"
+hash = "1057fec25e8cfbdedb54d4908ae73de6fc03e7ae065e757601da9183637ba037"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/bouton_survol.png"
+hash = "cbc3e805068a926532637b376f4e3bfe087b14df40ff46a851ede282dc8b25f3"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/carte.png"
+hash = "e6129b91576bdab7337cb41f54e65c2120dc2ac3cb6b31688a0b7dc06d1d9734"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/chargement.png"
+hash = "8242568ab2d2608df93bc48224267290f85b12ec7778543758699806b4a8eb1b"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/ciel_lune.png"
+hash = "e19ecaa7dcc7aaed86c75daadda7be7bb232740792f2e66d1088ffd4f00ba0c5"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/ciel_montee.png"
+hash = "9e7b63beaffd6e490ffae7174544ec371adbddf2250639eb09d0a2d12e0cb733"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/flamme.apng"
+hash = "8048462f61b67ac0a047a5293da52e8c7912259d0d18d8d0ce6df08fa1eec4a9"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/flamme.png"
+hash = "6dbfef5cd3980da7d0cd476969868612501369dbede78b0a634b84c0d9c05b24"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fumee0.png"
+hash = "264bcd7ceb11777ea268191e1981f4b9d4c8da911a1b97eb31bfa5d32ee65f89"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fumee1.png"
+hash = "dfd8f5fcf4a79f9938df801d47bdd93a50f782a9b3edc272348f1de14d49b131"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fumee2.png"
+hash = "8570f39ce6f7c0c53c59064e53515399e570859d8f5f1dfdbd2ba23f2aa0461d"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fumee3.png"
+hash = "ea01e687ed8d8dfa88004767b11b2631528849e8878bb834a6f757f1096ae6c5"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fusee_lune.png"
+hash = "70728b603668fd05049578b6aeac219944b97fda5a0eb26844bbb5174f7c4860"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/fusee_terre.png"
+hash = "2fe0046b7de200f9ce64f2612175f8e3b51929c75781873def8eeb4216ded49c"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/langue.png"
+hash = "6f170db209f3f55b9b3bd35c5c80bd5b40e0c2bb4acb0344cd6ddc6a7b254761"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/langue_survol.png"
+hash = "4960c6f28129860e3c2a6217f09dd6203ffab0ea17dfc4f47aa04742c004eeac"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/logo.apng"
+hash = "fc6c13236f2fa9ace4e0797771f130820f3916af7ebc2fb320aa3431e7df376c"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/logo.png"
+hash = "7ae6316eb560b9679875e8ecb181d2041064980e1c8d12e6cf37949d0a00ab24"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/ombre_lune.png"
+hash = "383d715ee869869f3505ba60d3ad3a2aff33daeac06a5e384f0e33b32b0a0b0c"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/ombre_terre.png"
+hash = "dda39b776b81f417a1a5e6d70a839e173449fdd8b69151513518e36b4c9dca88"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/sol_lune.png"
+hash = "cfe8988c4127d0e0ef91c042c3a532c9b397211124bfa8cc1908ca01d18ca2b0"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/sol_terre.png"
+hash = "637b70a1558eda331f3d6682155e20965881e5fd987c4fc068cbe5a0e3b93987"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/vide.png"
+hash = "bea4ce1963dbe3d79ce9bd3f520939d081e6decd576bf418ec4b12666e17156a"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/voile.png"
+hash = "9db87acc917dd882abc4bd436e0382274e32dd4fa640bb1e72db08adb2846df4"
+
+[[files]]
+file = "config/fancymenu/assets/skyward/voile_bas.png"
+hash = "bbb28c3823b9e00522e1711bdf388a8fa46d3abade7eaefe67f2874ac386c6a3"
+
+[[files]]
 file = "config/fancymenu/assets/skyward_news.md"
-hash = "408bc1b2c243df8f247d79a0b3fa213593772248a0fd9c0b99636d7d86b30483"
+hash = "d21bf8e55366c8602c778fb5f8e10f05ccbea5c68dd2934e69d48a2a6c140878"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_accueil.txt"
-hash = "4938c1595efbbf8bdf7759b2936d17d27de1cac2e20506202ba47466b66b30ec"
+hash = "eb475563d8a3a9198586879e30ecf1a7050f2c6a3dcdb958cbb93f18af8a7f28"
+
+[[files]]
+file = "config/fancymenu/customization/skyward_chargement.txt"
+hash = "be91b57d4c5054f4baa3aac8657da1be66ff76a19d8596be93cfdd5bc8b9e685"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "8b18616a664d9976f8ccff63fd1230e3cb9dd435bd55407336c1a0d2b05e4a1b"
+hash = "690d9ba9bdd84e595ce3127d358ca2b10d8ec9ed891de0910005883c4af1bc64"
 
 [[files]]
 file = "config/skyward_install.json"
@@ -27,7 +159,7 @@ hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
 [[files]]
 file = "config/skyward_install_check-client.toml"
-hash = "33aba18678c06edb2261fcdd8245566ac205337a875374579f16538f65fb3e87"
+hash = "532dd263b021ab05fd5e15632f65e79b63f8e8f9cb7331859db5f8701e99a9ff"
 
 [[files]]
 file = "defaultconfigs/combattoggle-server.toml"
@@ -158,6 +290,16 @@ metafile = true
 [[files]]
 file = "mods/directauth.pw.toml"
 hash = "ea19b5d87367a3245e622c8c798ee551319e6065f36465a4be8cf3688a8a43f4"
+metafile = true
+
+[[files]]
+file = "mods/drippy-early-loading-module.pw.toml"
+hash = "2ff32af633a8049139cc0dfff0d74494a926f6c3a0b18659c2cad1608c1bda3f"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "06fa5b6eda399646a4d57953b6a21578811364c68843888732e742db90ac0b61"
 metafile = true
 
 [[files]]

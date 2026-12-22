@@ -1,0 +1,13 @@
+name = "Drippy Loading Screen"
+filename = "drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/v3CYg2V9/versions/uqctAyKu/drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar"
+hash-format = "sha512"
+hash = "256acf9650c553953dc99f19d59dd4d2fb0314222beb098d987b8ae1881b0ef373e8abe3839dabc90f1b46cc178ef08f7a8ecd9a10b9376382c04a57d01336c4"
+
+[update]
+[update.modrinth]
+mod-id = "v3CYg2V9"
+version = "uqctAyKu"

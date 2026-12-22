@@ -1,0 +1,13 @@
+name = "Drippy Early Loading Module"
+filename = "drippyloadingscreen-earlywindow_forge_3.2.1_MC_1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/k3TlcLvL/versions/SyXfAkOy/drippyloadingscreen-earlywindow_forge_3.2.1_MC_1.20.1.jar"
+hash-format = "sha512"
+hash = "b666a6dab5224aaa99f5ec871a45f32b71f4da8b3d51b285560093a210c048e7f159a00dd1efa1ffd5f8b26f8fdcb533e179986af036da2a7838a7c82fa7fe70"
+
+[update]
+[update.modrinth]
+mod-id = "k3TlcLvL"
+version = "SyXfAkOy"

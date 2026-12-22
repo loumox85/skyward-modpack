@@ -1,8 +1,16 @@
 ##[customization]
 
-B:show_customization_overlay = 'true';
+B:show_customization_overlay = 'false';
 
 ##[tutorial]
 
 B:show_welcome_screen = 'false';
 
+##[loading]
+
+S:game_intro_animation_name = '';
+S:custom_game_intro_skip_text = '';
+B:allow_game_intro_skip = 'true';
+B:game_intro_fade_out = 'true';
+B:game_intro_ignore_animation_loops = 'true';
+F:game_intro_volume = '1.0';
