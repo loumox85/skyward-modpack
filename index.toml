@@ -146,6 +146,11 @@ file = "config/fancymenu/options.txt"
 hash = "35619282d7913e660a0e0d9c992eefe2ca16e4d979b2c72bea538781120bf842"
 
 [[files]]
+file = "config/keybindatlas-client.toml"
+hash = "3487c4e3b94fe7619a14c5e97d09d41f6f89c4426d0679d722583df279471358"
+preserve = true
+
+[[files]]
 file = "config/skyward_install.json"
 hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
@@ -449,6 +454,11 @@ hash = "d3936a59df6e06c3a5857a7de51023b3a824ee9b9d37d00fca809e9f18ce57ec"
 metafile = true
 
 [[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "4efe44ce7239637ba7663f18995a2d692722c2325484e705724749660a9487ef"
+metafile = true
+
+[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "646e07186d74573a2fbe26164fb39f037ae614c9ddcda21e969603d825d2aae5"
 metafile = true
@@ -603,5 +613,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "f566797a98fd7b98006e71617e0b10f417c92449998b5664fb46adbb2a02d12d"
+hash = "11143d49420565cd3e8bf8b1899af37e31282b455848b8ec80fe73efcd8a978d"
 preserve = true
