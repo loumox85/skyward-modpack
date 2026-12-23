@@ -1,0 +1,13 @@
+name = "Glowing Emissive Ores Definitive Edition"
+filename = "GEODE-v1.0.5-RP1.118.0-mc1.18-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/U8Iw4AfP/versions/XfDUG6iQ/GEODE-v1.0.5-RP1.118.0-mc1.18-26.4.jar"
+hash-format = "sha512"
+hash = "32218b0cbb0350c53b75c739ccde20934482f362f34657530a0be1b4664e6f75bef3348de4e857ba002e97f529f5ca6ef6a9dfca15a805041b69fc565c42e5b7"
+
+[update]
+[update.modrinth]
+mod-id = "U8Iw4AfP"
+version = "XfDUG6iQ"

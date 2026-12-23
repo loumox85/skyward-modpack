@@ -154,8 +154,37 @@ file = "config/skyward_install_check-client.toml"
 hash = "3f21c6d86979dfeff93772b47569f8bd082d7f0434b0dc87c16a566c15003255"
 
 [[files]]
+file = "config/sodium-extra-options.json"
+hash = "b6be2a966cf0c9fe26ff23ec0fc17e201b57b466bebe0d42b9e9cde35be41d4f"
+preserve = true
+
+[[files]]
 file = "defaultconfigs/combattoggle-server.toml"
 hash = "ca0d053f89f8585732552ab04bc2d81378e62af402f1315642e26941e64395f1"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_frost_crystal.json"
+hash = "41e3d6ccf118951c4ab1acfa990d24101ffd45c8f3cd1e7b28408639296eb049"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_frost_crystal_obsidian.json"
+hash = "71dc9e8e34662b42de5dc8d5fdd97171c0ad9bbbcb438cf4a1c40d7f310478f3"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_frost_crystal_stone.json"
+hash = "d6b3342609be2c18754590aec0adacd4c94d6de6c024a011c3d60746ff77f2be"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_lava_crystal.json"
+hash = "70351fb7972a204d417018748ec63773ceb25db90d588dde83c957695e23ccb3"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_lava_crystal_obsidian.json"
+hash = "cac1ca7507431690e9c72e75c0b75d049b8720be5e518311c834be7eb0f3e3fe"
+
+[[files]]
+file = "kubejs/assets/armorplus/models/block/ore_lava_crystal_stone.json"
+hash = "794ec1d59b58e5eedf82a3b24b530b317dfc0c372dd2ee2534e8d315ec307d6d"
 
 [[files]]
 file = "kubejs/assets/create_hypertube/lang/en_us.json"
@@ -257,6 +286,11 @@ metafile = true
 [[files]]
 file = "mods/connectivity.pw.toml"
 hash = "ecc19205a3523f1d410c75ab03c60e8b7089820a87ad275f36a4a220cc7b6744"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "4063abe583282834b2f78e3b3e6b9ee4d231a680f74c020e405a4ef196f21ee4"
 metafile = true
 
 [[files]]
@@ -370,6 +404,11 @@ hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
 metafile = true
 
 [[files]]
+file = "mods/glowing-emissive-ores-definitive-edition.pw.toml"
+hash = "80d81f092150521f6856882a318cbd2ffd3fc5c7113718c166486881ae534e48"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "df07d5af0d287b944943b65e0b0990dc21fbbad6fee05b9d698a9f62b906ea9c"
 metafile = true
@@ -402,6 +441,11 @@ metafile = true
 [[files]]
 file = "mods/journeymap.pw.toml"
 hash = "5ee2ad3a45076daa86e1ce5a6acbda9f9aaac72cd3efeb1334ac322aa3cfc147"
+metafile = true
+
+[[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "d3936a59df6e06c3a5857a7de51023b3a824ee9b9d37d00fca809e9f18ce57ec"
 metafile = true
 
 [[files]]
@@ -472,6 +516,16 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
+metafile = true
+
+[[files]]
+file = "mods/rubidium-extra.pw.toml"
+hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "b8c7497acbf4890b4609b6b20de7affdd3482fc99af975d9ff6b29c075e1d8a7"
 metafile = true
 
 [[files]]
@@ -549,5 +603,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1cd1d4db16df22448e03b217386b8255c77e4bebf889cb17946295b715f0e44c"
+hash = "f566797a98fd7b98006e71617e0b10f417c92449998b5664fb46adbb2a02d12d"
 preserve = true
