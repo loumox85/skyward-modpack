@@ -45,6 +45,7 @@ Copie aussi les deux jars Skyward du dossier `mods/`, puis les dossiers `config/
 | Combat Toggle | `combattoggle-2.0.0.jar` | https://modrinth.com/mod/o97ryxJy/version/MLd8911U |
 | Connectivity | `connectivity-1.20.1-7.7.jar` | https://www.curseforge.com/projects/470193 |
 | Controlling | `Controlling-forge-1.20.1-12.0.2.jar` | https://modrinth.com/mod/xv94TkTM/version/LH6Bi6Am |
+| Create Repair | `create_repair-forge-1.20.1-1.3.0-all.jar` | https://modrinth.com/mod/G3K7UdxY/version/Cu8CVRG9 |
 | Create Crafts & Additions | `createaddition-1.20.1-1.3.3.jar` | https://modrinth.com/mod/kU1G12Nn/version/9LgyB6Yb |
 | Create | `create-1.20.1-6.0.8.jar` | https://modrinth.com/mod/LNytGWDc/version/8amzvn9x |
 | Create: Hypertubes | `create_hypertube-0.6.1-FORGE.jar` | https://modrinth.com/mod/ATDdrG1y/version/Kk87Hx6x |
