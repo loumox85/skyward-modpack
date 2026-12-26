@@ -1,3 +1,3 @@
-**Nouveautés**
-- Nouveau lobby et shop
-- Carte des trains
+**Actus**
+- Modpack quasi fini
+- Bonnes fêtes à tous !
