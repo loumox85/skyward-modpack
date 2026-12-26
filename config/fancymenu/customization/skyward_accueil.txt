@@ -389,7 +389,7 @@ element {
   width = 134
   height = 42
   stay_on_screen = false
-  source = [source:local]/config/fancymenu/assets/skyward_news.md
+  source = [source:web]https://raw.githubusercontent.com/Loumox85/skyward-modpack/main/actus.md
   source_mode = resource
   interactable = false
   user_scrolling = false

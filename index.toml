@@ -135,7 +135,7 @@ hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_accueil.txt"
-hash = "a39a756b1ba2fa5f77971214186559736a2c3a4ba5bda9decd26778bc2064be1"
+hash = "0e540523f158a7ba38e0913128a484b850e6f869ca30d00d56561a9364704c1e"
 
 [[files]]
 file = "config/fancymenu/customization/skyward_chargement.txt"
@@ -156,7 +156,7 @@ hash = "1850a00677d6c263d1c518fdd09773450dd56ced7336acd0c958ef6b3d0d7cd2"
 
 [[files]]
 file = "config/skyward_install_check-client.toml"
-hash = "3f21c6d86979dfeff93772b47569f8bd082d7f0434b0dc87c16a566c15003255"
+hash = "babb4bd97f75dc746d51a06961f9f2f2b955328d1023c8e6f06032c16e5c3527"
 
 [[files]]
 file = "config/sodium-extra-options.json"
