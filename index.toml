@@ -200,42 +200,6 @@ file = "kubejs/assets/create_hypertube/lang/fr_fr.json"
 hash = "1741e1eaadd72b0e395c8fbcfbbc8e7c08f800fc535a7eb3b4bb01073fc26a02"
 
 [[files]]
-file = "kubejs/assets/minecraft/font/default.json"
-hash = "f2818c3af0eb5e74999ed3197c3ed664edf741cc2aeae07d7469ea8f01682d74"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/adminprefix.png"
-hash = "aa9d55d8ed84c92308f8bd8e7e8d69cda8309c1ed026439dbc3a3690289aa768"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/devprefix.png"
-hash = "404f6ee3331b2aae1aaa4045fd6bfaa0b75c8ed4e10334bff8d693d9fefa224b"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/helperprefix.png"
-hash = "fe4dbf60a00b280dd79e2143ec9805abeb017d002d7662d42b662a7e5fbb0bb3"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/joueurprefix.png"
-hash = "6452f78bd49b1d2486579651bf2bf5c7b71acb42c436930a81e70a774f2f1665"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/modprefix.png"
-hash = "9439f7e9e25f4702c81dfa8e71bbf6c3d30079a3ee94031334ac4c8c3f277c1d"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/ownerprefix.png"
-hash = "829adf57ecb30873aa6c7c2497579d412c9530fa2eb0e299e57655d052b9a6f9"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/streamerprefix.png"
-hash = "df005cc184938258108ee7384f5c84dd4ac6ef667ed3e1ebcefa810e9b105c4b"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/ranks/vipprefix.png"
-hash = "706ebf564ae5864e2ff6ef2c866914663ad8c4ef2944e5698093470c48f0b49c"
-
-[[files]]
 file = "kubejs/data/armorplus/worldgen/placed_feature/ore_frost_crystal.json"
 hash = "7b2182c6503f8a652287c410498f3b8066b2b43bd4cea42604ece49ed85666cc"
 
@@ -654,5 +618,9 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "11143d49420565cd3e8bf8b1899af37e31282b455848b8ec80fe73efcd8a978d"
+hash = "b9dd3f1f05582ac91a54dc8975c95680f254215f0625ffaa27a4473e2f93828b"
 preserve = true
+
+[[files]]
+file = "resourcepacks/Loumoxs-Ranks-Pack.zip"
+hash = "3b019fb1f06776561fb171e14f46ff787ac82fc62a7e053d639849cdbb50023d"

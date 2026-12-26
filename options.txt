@@ -1,4 +1,5 @@
 version:3465
+resourcePacks:["vanilla","mod_resources","file/Loumoxs-Ranks-Pack.zip"]
 renderDistance:12
 simulationDistance:8
 fancyGraphics:false
